@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Editable Data Table
 
 A React data table for editing large datasets (10,000 + rows) with inline
@@ -95,3 +96,6 @@ that same value to the server, so both stay in sync.
 - Row.jsx — one row: read view or edit view, Save/Cancel/Undo, "Saving…" state
 - EditableCell.jsx — one cell: text input, numeric input, or read-only display
 - Pagination.jsx — page controls 
+=======
+
+>>>>>>> 150c0e4b89abb170615f67dfe42b2d01e1de4223
